@@ -1,0 +1,17 @@
+﻿/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/src/
+!/dist/
+!/docs/
+/dist/*
+!/dist/ВыгрузкаКМ.epf
+*.1CD
+*.xls*
+*.csv
+*.dt
+*.cf
+*.log
+*.tmp
+.env*
