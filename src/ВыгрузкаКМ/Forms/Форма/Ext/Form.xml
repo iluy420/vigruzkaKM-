@@ -3,17 +3,36 @@
   <AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
     <Autofill>false</Autofill>
   </AutoCommandBar>
+  <Events>
+    <Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+  </Events>
   <ChildItems>
+    <UsualGroup name="ВыборЗаказов" id="41">
+      <Group>Horizontal</Group>
+      <ShowTitle>false</ShowTitle>
+      <ChildItems>
+        <Button name="Подобрать" id="42">
+          <Type>UsualButton</Type>
+          <CommandName>Form.Command.Подобрать</CommandName>
+        </Button>
+        <Button name="УдалитьЗаказ" id="43">
+          <Type>UsualButton</Type>
+          <CommandName>Form.Command.УдалитьЗаказ</CommandName>
+        </Button>
+        <Button name="Очистить" id="30">
+          <Type>UsualButton</Type>
+          <CommandName>Form.Command.Очистить</CommandName>
+        </Button>
+      </ChildItems>
+    </UsualGroup>
     <Table name="Заказы" id="1">
+      <ReadOnly>true</ReadOnly>
       <DataPath>Заказы</DataPath>
       <AutoCommandBar name="ЗаказыКоманднаяПанель" id="2" />
       <ChildItems>
-        <InputField name="ЗаказыЗаказ" id="5">
+        <LabelField name="ЗаказыЗаказ" id="5">
           <DataPath>Заказы.Заказ</DataPath>
-          <Events>
-            <Event name="OnChange">ЗаказПриИзменении</Event>
-          </Events>
-        </InputField>
+        </LabelField>
         <LabelField name="ЗаказыНомер" id="6">
           <DataPath>Заказы.Номер</DataPath>
         </LabelField>
@@ -28,10 +47,6 @@
         </LabelField>
       </ChildItems>
     </Table>
-    <Button name="Очистить" id="30">
-      <Type>UsualButton</Type>
-      <CommandName>Form.Command.Очистить</CommandName>
-    </Button>
     <CheckBoxField name="ОбщийФайл" id="20">
       <DataPath>ОбщийФайл</DataPath>
       <CheckBoxType>Auto</CheckBoxType>
@@ -167,6 +182,24 @@
     </Attribute>
   </Attributes>
   <Commands>
+    <Command name="Подобрать" id="4">
+      <Title>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Добавить заказы</v8:content>
+        </v8:item>
+      </Title>
+      <Action>Подобрать</Action>
+    </Command>
+    <Command name="УдалитьЗаказ" id="5">
+      <Title>
+        <v8:item>
+          <v8:lang>ru</v8:lang>
+          <v8:content>Удалить строку</v8:content>
+        </v8:item>
+      </Title>
+      <Action>УдалитьЗаказ</Action>
+    </Command>
     <Command name="Очистить" id="1">
       <Title>
         <v8:item>
