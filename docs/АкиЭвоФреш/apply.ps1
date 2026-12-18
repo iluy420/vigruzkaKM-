@@ -23,3 +23,12 @@ foreach ($j in 6531,6538) {
 $x[10317] = $x[10317].Replace('>Тип<', '>Тип / маркировка<')
 Set-Content $module ($f[0..4574] + $f[4590..5041] + @($parts[2]) + $f[5042..($f.Count-1)]) -Encoding UTF8
 Set-Content $form $x -Encoding UTF8
+$price = (Get-Content "$PSScriptRoot/prices.bsl" -Raw -Encoding UTF8).TrimEnd() -split '\r?\n// ---\r?\n'
+$f = Get-Content $module -Encoding UTF8
+if ($price.Count -ne 3 -or $f[5148] -notmatch 'СсылкаНового.ПолучитьОбъект') { throw 'Проверьте версию формы' }
+foreach ($j in 4412,5008,5192) {
+    $f[$j] = $f[$j].Replace('akiev_Модуль.ПолучитьСсылкуПоGUID( "Номенклатура", ', 'НайтиТоварЭвотора(')
+}
+$f[5148] = '		Если ЕстьТоварЭвотора(СсылкаНового) Тогда'
+$f[4684] = $price[2]
+Set-Content $module ($f[0..4947] + @($price[1]) + $f[4961..5046] + @($price[0]) + $f[5047..($f.Count-1)]) -Encoding UTF8
