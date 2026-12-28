@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="CommonModule.МодификацияКонфигурацииПереопределяемый" id="598304a2-53d3-42af-ae1c-3b92c06892e4" configVersion="3bde0ef9d5359eef8654f5bf26a15e3b63a32fbd"/>
+		<Metadata name="CommonModule.МодификацияКонфигурацииПереопределяемый.Module" id="598304a2-53d3-42af-ae1c-3b92c06892e4.0" configVersion="f28c907b66277b5181bab7a38e08f8d81a58df4b"/>
+		<Metadata name="Configuration.ДопПоляУпаковочногоЛиста" id="b35310c6-0591-46fd-a448-58233aff5fc9" configVersion="203538de7aa57dcd12179d2805bbed1f7cec71f5"/>
+		<Metadata name="Document.УпаковочныйЛист" id="989d66be-d9df-4313-9359-eac85aff9004" configVersion="899608f69619196fc7baa27d0a49426d090d9da1">
+			<Metadata name="Document.УпаковочныйЛист.TabularSection.Товары.Attribute.доп_EAN13" id="31897b38-0d02-44eb-8966-fb1278aa79b8"/>
+			<Metadata name="Document.УпаковочныйЛист.TabularSection.Товары" id="63cb13ae-29b2-44aa-8aa8-c86e2b6fbdd4"/>
+			<Metadata name="Document.УпаковочныйЛист.TabularSection.Товары.Attribute.доп_КМ" id="ff75d9c4-d2c1-4f19-a7b7-fbe04397bc8c"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="979f470a-2e4a-4ccc-ba02-7c2a6a41b5b3" configVersion="5a702fcd9b1cf0f471c0b64b47081fcad70a37c2"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
